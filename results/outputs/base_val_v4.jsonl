@@ -1,0 +1,300 @@
+{"id": "validation_0000", "question": "69 - 41", "output": "69 - 41 = 28", "pred": null, "answer": 28}
+{"id": "validation_0001", "question": "17 * 9", "output": "17 * 9 = 153\nFINAL: 153", "pred": 153, "answer": 153}
+{"id": "validation_0002", "question": "79 - 78", "output": "79 - 78 = 1", "pred": null, "answer": 1}
+{"id": "validation_0003", "question": "66 * 78 - 26", "output": "66 * 78 = 4948\n4948 - 26 = 4922\nFINAL: 4922", "pred": 4922, "answer": 5122}
+{"id": "validation_0004", "question": "50 + 8 * 9", "output": "50 + 8 * 9 = 50 + 72 = 122\nFINAL: 122", "pred": 122, "answer": 122}
+{"id": "validation_0005", "question": "31 + 89", "output": "31 + 89 = 120\nFINAL: 120", "pred": 120, "answer": 120}
+{"id": "validation_0006", "question": "(75 - 23) * 7", "output": "75 - 23 = 52\n52 * 7 = 364\nFINAL: 364", "pred": 364, "answer": 364}
+{"id": "validation_0007", "question": "25 + 47", "output": "25 + 47 = 72\nFINAL: 72", "pred": 72, "answer": 72}
+{"id": "validation_0008", "question": "22 + 45", "output": "22 + 45 = 67\nFINAL: 67", "pred": 67, "answer": 67}
+{"id": "validation_0009", "question": "39 * 64 - 29", "output": "39 * 64 = 2576\n2576 - 29 = 2547\nFINAL: 2547", "pred": 2547, "answer": 2467}
+{"id": "validation_0010", "question": "42 * 7", "output": "42 * 7 = 294\nFINAL: 294", "pred": 294, "answer": 294}
+{"id": "validation_0011", "question": "86 + 5 * 7", "output": "86 + 5 * 7 = 86 + 35 = 121\nFINAL: 121", "pred": 121, "answer": 121}
+{"id": "validation_0012", "question": "24 * 3", "output": "24 * 3 = 72\nFINAL: 72", "pred": 72, "answer": 72}
+{"id": "validation_0013", "question": "49 + 2 * 4", "output": "49 + 2 * 4 = 49 + 8 = 57\nFINAL: 57", "pred": 57, "answer": 57}
+{"id": "validation_0014", "question": "(99 - 42) * 8", "output": "99 - 42 = 57\n57 * 8 = 456\nFINAL: 456", "pred": 456, "answer": 456}
+{"id": "validation_0015", "question": "45 * 2", "output": "45 * 2 = 90\nFINAL: 90", "pred": 90, "answer": 90}
+{"id": "validation_0016", "question": "15 * 8", "output": "15 * 8 = 120\nFINAL: 120", "pred": 120, "answer": 120}
+{"id": "validation_0017", "question": "46 + 83", "output": "46 + 83 = 129\nFINAL: 129", "pred": 129, "answer": 129}
+{"id": "validation_0018", "question": "(75 - 57) * 5", "output": "75 - 57 = 18\n18 * 5 = 90\nFINAL: 90", "pred": 90, "answer": 90}
+{"id": "validation_0019", "question": "73 + 3 * 6", "output": "73 + 3 * 6 = 73 + 18 = 91\nFINAL: 91", "pred": 91, "answer": 91}
+{"id": "validation_0020", "question": "72 * 85 - 44", "output": "72 * 85 = 6120\n6120 - 44 = 6076\nFINAL: 6076", "pred": 6076, "answer": 6076}
+{"id": "validation_0021", "question": "(89 - 18) * 6", "output": "89 - 18 = 71\n71 * 6 = 426\nFINAL: 426", "pred": 426, "answer": 426}
+{"id": "validation_0022", "question": "85 + 94", "output": "85 + 94 = 179\nFINAL: 179", "pred": 179, "answer": 179}
+{"id": "validation_0023", "question": "84 - 13", "output": "84 - 13 = 71\nFINAL: 71", "pred": 71, "answer": 71}
+{"id": "validation_0024", "question": "(65 - 19) * 9", "output": "65 - 19 = 46\n46 * 9 = 414\nFINAL: 414", "pred": 414, "answer": 414}
+{"id": "validation_0025", "question": "22 + 5 * 6", "output": "22 + 5 * 6 = 28", "pred": null, "answer": 52}
+{"id": "validation_0026", "question": "39 + 65", "output": "39 + 65 = 104\nFINAL: 104", "pred": 104, "answer": 104}
+{"id": "validation_0027", "question": "(65 - 33) * 5", "output": "65 - 33 = 32\n32 * 5 = 160\nFINAL: 160", "pred": 160, "answer": 160}
+{"id": "validation_0028", "question": "92 * 3", "output": "92 * 3 = 276\nFINAL: 276", "pred": 276, "answer": 276}
+{"id": "validation_0029", "question": "75 + 3 * 5", "output": "FINAL: 75 + 3 * 5 = 80", "pred": 75, "answer": 90}
+{"id": "validation_0030", "question": "44 + 76", "output": "44 + 76 = 120\nFINAL: 120", "pred": 120, "answer": 120}
+{"id": "validation_0031", "question": "(36 - 15) * 8", "output": "36 - 15 = 21\n21 * 8 = 168\nFINAL: 168", "pred": 168, "answer": 168}
+{"id": "validation_0032", "question": "(99 - 52) * 7", "output": "99 - 52 = 47\n47 * 7 = 329\nFINAL: 329", "pred": 329, "answer": 329}
+{"id": "validation_0033", "question": "(93 - 93) * 9", "output": "FINAL: 0", "pred": 0, "answer": 0}
+{"id": "validation_0034", "question": "68 + 4 * 8", "output": "FINAL: 68 + 4 * 8 = 76", "pred": 68, "answer": 100}
+{"id": "validation_0035", "question": "32 * 2", "output": "32 * 2 = 64\nFINAL: 64", "pred": 64, "answer": 64}
+{"id": "validation_0036", "question": "46 - 38", "output": "46 - 38 = 8", "pred": null, "answer": 8}
+{"id": "validation_0037", "question": "33 * 9", "output": "33 * 9 = 297\nFINAL: 297", "pred": 297, "answer": 297}
+{"id": "validation_0038", "question": "79 + 87", "output": "79 + 87 = 166\nFINAL: 166", "pred": 166, "answer": 166}
+{"id": "validation_0039", "question": "18 * 75 - 86", "output": "18 * 75 = 1350\n1350 - 86 = 1264\nFINAL: 1264", "pred": 1264, "answer": 1264}
+{"id": "validation_0040", "question": "13 * 67 - 84", "output": "13 * 67 = 871\n871 - 84 = 887\nFINAL: 887", "pred": 887, "answer": 787}
+{"id": "validation_0041", "question": "96 + 3 * 3", "output": "96 + 3 * 3 = 96 + 9 = 105\nFINAL: 105", "pred": 105, "answer": 105}
+{"id": "validation_0042", "question": "16 * 61 - 38", "output": "16 * 61 = 976\n976 - 38 = 938\nFINAL: 938", "pred": 938, "answer": 938}
+{"id": "validation_0043", "question": "65 + 97", "output": "FINAL: 65 + 97 = 162", "pred": 65, "answer": 162}
+{"id": "validation_0044", "question": "88 * 2", "output": "88 * 2 = 176\nFINAL: 176", "pred": 176, "answer": 176}
+{"id": "validation_0045", "question": "11 * 49 - 65", "output": "11 * 49 = 539\n539 - 65 = 474\nFINAL: 474", "pred": 474, "answer": 474}
+{"id": "validation_0046", "question": "40 * 95 - 50", "output": "40 * 95 = 3800\n3800 - 50 = 3750\nFINAL: 3750", "pred": 3750, "answer": 3750}
+{"id": "validation_0047", "question": "43 * 8", "output": "43 * 8 = 344\nFINAL: 344", "pred": 344, "answer": 344}
+{"id": "validation_0048", "question": "13 * 8", "output": "13 * 8 = 104\nFINAL: 104", "pred": 104, "answer": 104}
+{"id": "validation_0049", "question": "98 + 5 * 9", "output": "98 + 5 * 9 = 98 + 45 = 143\nFINAL: 143", "pred": 143, "answer": 143}
+{"id": "validation_0050", "question": "70 + 5 * 8", "output": "70 + 5 * 8 = 70 + 40 = 110\nFINAL: 110", "pred": 110, "answer": 110}
+{"id": "validation_0051", "question": "47 + 77", "output": "47 + 77 = 124\nFINAL: 124", "pred": 124, "answer": 124}
+{"id": "validation_0052", "question": "57 + 69", "output": "FINAL: 57 + 69 = 126", "pred": 57, "answer": 126}
+{"id": "validation_0053", "question": "40 * 5", "output": "40 * 5 = 200\nFINAL: 200", "pred": 200, "answer": 200}
+{"id": "validation_0054", "question": "26 * 2", "output": "26 * 2 = 52\nFINAL: 52", "pred": 52, "answer": 52}
+{"id": "validation_0055", "question": "(82 - 62) * 8", "output": "82 - 62 = 20\n20 * 8 = 160\nFINAL: 160", "pred": 160, "answer": 160}
+{"id": "validation_0056", "question": "59 - 15", "output": "59 - 15 = 44\nFINAL: 44", "pred": 44, "answer": 44}
+{"id": "validation_0057", "question": "28 * 7", "output": "28 * 7 = 196\nFINAL: 196", "pred": 196, "answer": 196}
+{"id": "validation_0058", "question": "39 * 6", "output": "39 * 6 = 234\nFINAL: 234", "pred": 234, "answer": 234}
+{"id": "validation_0059", "question": "40 + 3 * 6", "output": "40 + 3 * 6 = 40 + 18 = 58\nFINAL: 58", "pred": 58, "answer": 58}
+{"id": "validation_0060", "question": "44 * 8", "output": "44 * 8 = 352\nFINAL: 352", "pred": 352, "answer": 352}
+{"id": "validation_0061", "question": "(72 - 58) * 5", "output": "72 - 58 = 14\n14 * 5 = 70\nFINAL: 70", "pred": 70, "answer": 70}
+{"id": "validation_0062", "question": "37 + 99", "output": "37 + 99 = 136\nFINAL: 136", "pred": 136, "answer": 136}
+{"id": "validation_0063", "question": "28 - 18", "output": "28 - 18 = 10", "pred": null, "answer": 10}
+{"id": "validation_0064", "question": "58 + 2 * 5", "output": "58 + 2 * 5 = 58 + 10 = 68\nFINAL: 68", "pred": 68, "answer": 68}
+{"id": "validation_0065", "question": "63 * 73 - 16", "output": "63 * 73 = 4539\n4539 - 16 = 4523\nFINAL: 4523", "pred": 4523, "answer": 4583}
+{"id": "validation_0066", "question": "56 * 78 - 25", "output": "56 * 78 = 4368\n4368 - 25 = 4343\nFINAL: 4343", "pred": 4343, "answer": 4343}
+{"id": "validation_0067", "question": "(84 - 11) * 4", "output": "84 - 11 = 73\n73 * 4 = 292\nFINAL: 292", "pred": 292, "answer": 292}
+{"id": "validation_0068", "question": "27 * 56 - 19", "output": "27 * 56 = 1512\n1512 - 19 = 1503\nFINAL: 1503", "pred": 1503, "answer": 1493}
+{"id": "validation_0069", "question": "(66 - 41) * 5", "output": "66 - 41 = 25\n25 * 5 = 125\nFINAL: 125", "pred": 125, "answer": 125}
+{"id": "validation_0070", "question": "84 - 57", "output": "84 - 57 = 27\nFINAL: 27", "pred": 27, "answer": 27}
+{"id": "validation_0071", "question": "11 * 46 - 93", "output": "11 * 46 = 46 * 11\n46 * 11 = 460\nFINAL: 460", "pred": 460, "answer": 413}
+{"id": "validation_0072", "question": "31 * 9", "output": "31 * 9 = 279\nFINAL: 279", "pred": 279, "answer": 279}
+{"id": "validation_0073", "question": "(77 - 60) * 9", "output": "77 - 60 = 17\n17 * 9 = 153\nFINAL: 153", "pred": 153, "answer": 153}
+{"id": "validation_0074", "question": "60 - 38", "output": "60 - 38 = 22\nFINAL: 22", "pred": 22, "answer": 22}
+{"id": "validation_0075", "question": "21 * 7", "output": "21 * 7 = 147\nFINAL: 147", "pred": 147, "answer": 147}
+{"id": "validation_0076", "question": "46 - 31", "output": "46 - 31 = 15\nFINAL: 15", "pred": 15, "answer": 15}
+{"id": "validation_0077", "question": "62 - 50", "output": "62 - 50 = 12\nFINAL: 12", "pred": 12, "answer": 12}
+{"id": "validation_0078", "question": "(75 - 54) * 2", "output": "75 - 54 = 21\n21 * 2 = 42\nFINAL: 42", "pred": 42, "answer": 42}
+{"id": "validation_0079", "question": "12 + 74", "output": "12 + 74 = 86\nFINAL: 86", "pred": 86, "answer": 86}
+{"id": "validation_0080", "question": "16 + 4 * 5", "output": "16 + 4 * 5 = 28", "pred": null, "answer": 36}
+{"id": "validation_0081", "question": "70 - 68", "output": "70 - 68 = 2", "pred": null, "answer": 2}
+{"id": "validation_0082", "question": "45 - 30", "output": "45 - 30 = 15\nFINAL: 15", "pred": 15, "answer": 15}
+{"id": "validation_0083", "question": "36 * 81 - 62", "output": "36 * 81 = 36 * 100 + 36 * 1\n36 * 100 = 3600\n36 * 1 = 36\n3600 + 36 = 3636\nFINAL: 3636", "pred": 3636, "answer": 2854}
+{"id": "validation_0084", "question": "45 + 88", "output": "45 + 88 = 133\nFINAL: 133", "pred": 133, "answer": 133}
+{"id": "validation_0085", "question": "17 + 67", "output": "17 + 67 = 84\nFINAL: 84", "pred": 84, "answer": 84}
+{"id": "validation_0086", "question": "40 + 92", "output": "40 + 92 = 132\nFINAL: 132", "pred": 132, "answer": 132}
+{"id": "validation_0087", "question": "28 + 59", "output": "28 + 59 = 87\nFINAL: 87", "pred": 87, "answer": 87}
+{"id": "validation_0088", "question": "65 + 2 * 9", "output": "FINAL: 65 + 2 * 9 = 77", "pred": 65, "answer": 83}
+{"id": "validation_0089", "question": "97 - 40", "output": "97 - 40 = 57\nFINAL: 57", "pred": 57, "answer": 57}
+{"id": "validation_0090", "question": "(90 - 36) * 8", "output": "90 - 36 = 54\n54 * 8 = 432\nFINAL: 432", "pred": 432, "answer": 432}
+{"id": "validation_0091", "question": "43 - 39", "output": "43 - 39 = 4\n\nFINAL: 4", "pred": 4, "answer": 4}
+{"id": "validation_0092", "question": "90 + 3 * 9", "output": "90 + 3 * 9 = 90 + 27 = 117\nFINAL: 117", "pred": 117, "answer": 117}
+{"id": "validation_0093", "question": "15 + 37", "output": "15 + 37 = 52\nFINAL: 52", "pred": 52, "answer": 52}
+{"id": "validation_0094", "question": "31 + 54", "output": "31 + 54 = 85\nFINAL: 85", "pred": 85, "answer": 85}
+{"id": "validation_0095", "question": "57 * 79 - 22", "output": "57 * 79 = 57 * 80 - 57\n57 * 80 = 57 * 100 - 57\n57 * 100 = 5700 - 57\n5700 - 57 = 5643\nFINAL: 5643", "pred": 5643, "answer": 4481}
+{"id": "validation_0096", "question": "57 + 95", "output": "57 + 95 = 152\nFINAL: 152", "pred": 152, "answer": 152}
+{"id": "validation_0097", "question": "30 * 37 - 71", "output": "30 * 37 = 1110\n1110 - 71 = 1039\nFINAL: 1039", "pred": 1039, "answer": 1039}
+{"id": "validation_0098", "question": "31 + 48", "output": "31 + 48 = 79\nFINAL: 79", "pred": 79, "answer": 79}
+{"id": "validation_0099", "question": "87 + 94", "output": "87 + 94 = 181\nFINAL: 181", "pred": 181, "answer": 181}
+{"id": "validation_0100", "question": "45 * 4", "output": "45 * 4 = 180\nFINAL: 180", "pred": 180, "answer": 180}
+{"id": "validation_0101", "question": "39 + 80", "output": "39 + 80 = 119\nFINAL: 119", "pred": 119, "answer": 119}
+{"id": "validation_0102", "question": "52 + 6 * 8", "output": "52 + 6 * 8 = 52 + 48 = 100\nFINAL: 100", "pred": 100, "answer": 100}
+{"id": "validation_0103", "question": "72 + 3 * 7", "output": "72 + 3 * 7 = 72 + 21 = 93\nFINAL: 93", "pred": 93, "answer": 93}
+{"id": "validation_0104", "question": "(86 - 29) * 8", "output": "86 - 29 = 57\n57 * 8 = 456\nFINAL: 456", "pred": 456, "answer": 456}
+{"id": "validation_0105", "question": "79 * 9", "output": "79 * 9 = 711\nFINAL: 711", "pred": 711, "answer": 711}
+{"id": "validation_0106", "question": "21 * 62 - 88", "output": "21 * 62 = 1302\n1302 - 88 = 1214\nFINAL: 1214", "pred": 1214, "answer": 1214}
+{"id": "validation_0107", "question": "(53 - 34) * 8", "output": "53 - 34 = 19\n19 * 8 = 152\nFINAL: 152", "pred": 152, "answer": 152}
+{"id": "validation_0108", "question": "78 * 97 - 68", "output": "78 * 97 = 78 * 100 - 78 * 1\n78 * 100 = 7800\n78 * 1 = 78\n7800 - 78 = 7792\nFINAL: 7792", "pred": 7792, "answer": 7498}
+{"id": "validation_0109", "question": "(65 - 38) * 5", "output": "65 - 38 = 27\n27 * 5 = 135\nFINAL: 135", "pred": 135, "answer": 135}
+{"id": "validation_0110", "question": "83 - 81", "output": "83 - 81 = 2", "pred": null, "answer": 2}
+{"id": "validation_0111", "question": "11 * 34 - 27", "output": "11 * 34 = 374\n374 - 27 = 347\nFINAL: 347", "pred": 347, "answer": 347}
+{"id": "validation_0112", "question": "(65 - 20) * 2", "output": "65 - 20 = 45\n45 * 2 = 90\nFINAL: 90", "pred": 90, "answer": 90}
+{"id": "validation_0113", "question": "(44 - 10) * 6", "output": "44 - 10 = 34\n34 * 6 = 204\nFINAL: 204", "pred": 204, "answer": 204}
+{"id": "validation_0114", "question": "(65 - 45) * 8", "output": "65 - 45 = 20\n20 * 8 = 160\nFINAL: 160", "pred": 160, "answer": 160}
+{"id": "validation_0115", "question": "49 + 75", "output": "49 + 75 = 124\nFINAL: 124", "pred": 124, "answer": 124}
+{"id": "validation_0116", "question": "68 + 2 * 5", "output": "68 + 2 * 5 = 68 + 10 = 78\nFINAL: 78", "pred": 78, "answer": 78}
+{"id": "validation_0117", "question": "94 + 3 * 7", "output": "94 + 3 * 7 = 94 + 21 = 115\nFINAL: 115", "pred": 115, "answer": 115}
+{"id": "validation_0118", "question": "51 + 5 * 8", "output": "51 + 5 * 8 = 51 + 40 = 91\nFINAL: 91", "pred": 91, "answer": 91}
+{"id": "validation_0119", "question": "(67 - 45) * 8", "output": "67 - 45 = 22\n22 * 8 = 176\nFINAL: 176", "pred": 176, "answer": 176}
+{"id": "validation_0120", "question": "13 * 35 - 31", "output": "13 * 35 = 455\n455 - 31 = 424\nFINAL: 424", "pred": 424, "answer": 424}
+{"id": "validation_0121", "question": "33 + 42", "output": "33 + 42 = 75\nFINAL: 75", "pred": 75, "answer": 75}
+{"id": "validation_0122", "question": "38 * 8", "output": "38 * 8 = 304\nFINAL: 304", "pred": 304, "answer": 304}
+{"id": "validation_0123", "question": "35 * 9", "output": "35 * 9 = 315\nFINAL: 315", "pred": 315, "answer": 315}
+{"id": "validation_0124", "question": "(48 - 14) * 7", "output": "48 - 14 = 34\n34 * 7 = 238\nFINAL: 238", "pred": 238, "answer": 238}
+{"id": "validation_0125", "question": "71 - 47", "output": "71 - 47 = 24\nFINAL: 24", "pred": 24, "answer": 24}
+{"id": "validation_0126", "question": "35 * 92 - 56", "output": "35 * 92 = 35 * 100 - 35 * 2\n35 * 100 = 3500\n35 * 2 = 70\n3500 - 70 = 3430\nFINAL: 3430", "pred": 3430, "answer": 3164}
+{"id": "validation_0127", "question": "61 * 68 - 36", "output": "61 * 68 = 4128\n4128 - 36 = 4102\nFINAL: 4102", "pred": 4102, "answer": 4112}
+{"id": "validation_0128", "question": "11 - 11", "output": "11 - 11 = 0", "pred": null, "answer": 0}
+{"id": "validation_0129", "question": "34 + 86", "output": "34 + 86 = 120\nFINAL: 120", "pred": 120, "answer": 120}
+{"id": "validation_0130", "question": "83 * 98 - 18", "output": "83 * 98 = 8304\n8304 - 18 = 8302\nFINAL: 8302", "pred": 8302, "answer": 8116}
+{"id": "validation_0131", "question": "35 * 44 - 34", "output": "35 * 44 = 1540\n1540 - 34 = 1506\nFINAL: 1506", "pred": 1506, "answer": 1506}
+{"id": "validation_0132", "question": "85 + 86", "output": "85 + 86 = 171\nFINAL: 171", "pred": 171, "answer": 171}
+{"id": "validation_0133", "question": "66 * 3", "output": "66 * 3 = 208\nFINAL: 208", "pred": 208, "answer": 198}
+{"id": "validation_0134", "question": "69 + 74", "output": "FINAL: 69 + 74 = 143", "pred": 69, "answer": 143}
+{"id": "validation_0135", "question": "73 * 9", "output": "73 * 9 = 657\nFINAL: 657", "pred": 657, "answer": 657}
+{"id": "validation_0136", "question": "38 * 7", "output": "38 * 7 = 266\nFINAL: 266", "pred": 266, "answer": 266}
+{"id": "validation_0137", "question": "36 * 82 - 50", "output": "36 * 82 = 36 * 100 - 36 * 5\n36 * 100 = 3600\n36 * 5 = 180\n3600 - 180 = 3420\nFINAL: 3420", "pred": 3420, "answer": 2902}
+{"id": "validation_0138", "question": "81 * 5", "output": "81 * 5 = 405\nFINAL: 405", "pred": 405, "answer": 405}
+{"id": "validation_0139", "question": "40 + 4 * 9", "output": "40 + 4 * 9 = 40 + 36 = 76\nFINAL: 76", "pred": 76, "answer": 76}
+{"id": "validation_0140", "question": "76 - 37", "output": "76 - 37 = 39\nFINAL: 39", "pred": 39, "answer": 39}
+{"id": "validation_0141", "question": "67 * 78 - 39", "output": "67 * 78 = 5246\n5246 - 39 = 5207\nFINAL: 5207", "pred": 5207, "answer": 5187}
+{"id": "validation_0142", "question": "59 * 6", "output": "FINAL: 354", "pred": 354, "answer": 354}
+{"id": "validation_0143", "question": "33 * 75 - 88", "output": "33 * 75 = 2475\n2475 - 88 = 2387\nFINAL: 2387", "pred": 2387, "answer": 2387}
+{"id": "validation_0144", "question": "(99 - 62) * 3", "output": "99 - 62 = 37\n37 * 3 = 111\nFINAL: 111", "pred": 111, "answer": 111}
+{"id": "validation_0145", "question": "50 + 2 * 2", "output": "50 + 2 * 2 = 50 + 4 = 54\nFINAL: 54", "pred": 54, "answer": 54}
+{"id": "validation_0146", "question": "90 * 8", "output": "90 * 8 = 720\nFINAL: 720", "pred": 720, "answer": 720}
+{"id": "validation_0147", "question": "77 + 5 * 6", "output": "77 + 5 * 6 = 77 + 30 = 107\nFINAL: 107", "pred": 107, "answer": 107}
+{"id": "validation_0148", "question": "31 + 91", "output": "31 + 91 = 122\nFINAL: 122", "pred": 122, "answer": 122}
+{"id": "validation_0149", "question": "80 + 6 * 9", "output": "80 + 6 * 9 = 80 + 54 = 134\nFINAL: 134", "pred": 134, "answer": 134}
+{"id": "validation_0150", "question": "(88 - 42) * 8", "output": "88 - 42 = 46\n46 * 8 = 368\nFINAL: 368", "pred": 368, "answer": 368}
+{"id": "validation_0151", "question": "71 + 9 * 9", "output": "71 + 9 * 9 = 71 + 81 = 152\nFINAL: 152", "pred": 152, "answer": 152}
+{"id": "validation_0152", "question": "49 + 95", "output": "49 + 95 = 144\nFINAL: 144", "pred": 144, "answer": 144}
+{"id": "validation_0153", "question": "27 + 5 * 6", "output": "27 + 5 * 6 = 27 + 30 = 57\nFINAL: 57", "pred": 57, "answer": 57}
+{"id": "validation_0154", "question": "49 * 50 - 73", "output": "49 * 50 = 2450\n2450 - 73 = 2477\nFINAL: 2477", "pred": 2477, "answer": 2377}
+{"id": "validation_0155", "question": "35 * 66 - 69", "output": "35 * 66 = 2310\n2310 - 69 = 2241\nFINAL: 2241", "pred": 2241, "answer": 2241}
+{"id": "validation_0156", "question": "31 * 67 - 32", "output": "31 * 67 = 2117\n2117 - 32 = 2085\nFINAL: 2085", "pred": 2085, "answer": 2045}
+{"id": "validation_0157", "question": "47 * 76 - 57", "output": "47 * 76 = 3632\n3632 - 57 = 3575\nFINAL: 3575", "pred": 3575, "answer": 3515}
+{"id": "validation_0158", "question": "81 + 9 * 9", "output": "81 + 9 * 9 = 81 + 81 = 162\nFINAL: 162", "pred": 162, "answer": 162}
+{"id": "validation_0159", "question": "81 + 6 * 8", "output": "81 + 6 * 8 = 81 + 48 = 129\nFINAL: 129", "pred": 129, "answer": 129}
+{"id": "validation_0160", "question": "19 * 31 - 69", "output": "19 * 31 = 589\n589 - 69 = 520\nFINAL: 520", "pred": 520, "answer": 520}
+{"id": "validation_0161", "question": "59 * 80 - 82", "output": "59 * 80 = 4720\n4720 - 82 = 4638\nFINAL: 4638", "pred": 4638, "answer": 4638}
+{"id": "validation_0162", "question": "(88 - 58) * 8", "output": "88 - 58 = 30\n30 * 8 = 240\nFINAL: 240", "pred": 240, "answer": 240}
+{"id": "validation_0163", "question": "25 * 6", "output": "25 * 6 = 150\nFINAL: 150", "pred": 150, "answer": 150}
+{"id": "validation_0164", "question": "54 - 10", "output": "54 - 10 = 44\nFINAL: 44", "pred": 44, "answer": 44}
+{"id": "validation_0165", "question": "61 + 2 * 4", "output": "61 + 2 * 4 = 61 + 8 = 69\nFINAL: 69", "pred": 69, "answer": 69}
+{"id": "validation_0166", "question": "30 + 98", "output": "30 + 98 = 128\nFINAL: 128", "pred": 128, "answer": 128}
+{"id": "validation_0167", "question": "45 * 3", "output": "45 * 3 = 135\nFINAL: 135", "pred": 135, "answer": 135}
+{"id": "validation_0168", "question": "87 - 32", "output": "87 - 32 = 55\nFINAL: 55", "pred": 55, "answer": 55}
+{"id": "validation_0169", "question": "81 - 34", "output": "81 - 34 = 47\nFINAL: 47", "pred": 47, "answer": 47}
+{"id": "validation_0170", "question": "(62 - 13) * 7", "output": "62 - 13 = 49\n49 * 7 = 343\nFINAL: 343", "pred": 343, "answer": 343}
+{"id": "validation_0171", "question": "58 + 67", "output": "58 + 67 = 125\nFINAL: 125", "pred": 125, "answer": 125}
+{"id": "validation_0172", "question": "34 * 7", "output": "34 * 7 = 238\nFINAL: 238", "pred": 238, "answer": 238}
+{"id": "validation_0173", "question": "15 + 56", "output": "15 + 56 = 71\nFINAL: 71", "pred": 71, "answer": 71}
+{"id": "validation_0174", "question": "11 + 4 * 9", "output": "11 + 4 * 9 = 11 + 36 = 47\nFINAL: 47", "pred": 47, "answer": 47}
+{"id": "validation_0175", "question": "91 * 7", "output": "91 * 7 = 637\nFINAL: 637", "pred": 637, "answer": 637}
+{"id": "validation_0176", "question": "52 + 2 * 7", "output": "52 + 2 * 7 = 52 + 14 = 66\nFINAL: 66", "pred": 66, "answer": 66}
+{"id": "validation_0177", "question": "49 + 6 * 8", "output": "49 + 6 * 8 = 49 + 48 = 97\nFINAL: 97", "pred": 97, "answer": 97}
+{"id": "validation_0178", "question": "17 + 5 * 8", "output": "17 + 5 * 8 = 29", "pred": null, "answer": 57}
+{"id": "validation_0179", "question": "(25 - 19) * 6", "output": "25 - 19 = 6\n6 * 6 = 36\nFINAL: 36", "pred": 36, "answer": 36}
+{"id": "validation_0180", "question": "73 - 28", "output": "73 - 28 = 45\nFINAL: 45", "pred": 45, "answer": 45}
+{"id": "validation_0181", "question": "65 - 41", "output": "65 - 41 = 24\nFINAL: 24", "pred": 24, "answer": 24}
+{"id": "validation_0182", "question": "61 - 18", "output": "61 - 18 = 43\nFINAL: 43", "pred": 43, "answer": 43}
+{"id": "validation_0183", "question": "57 + 4 * 8", "output": "57 + 4 * 8 = 57 + 32 = 89\nFINAL: 89", "pred": 89, "answer": 89}
+{"id": "validation_0184", "question": "43 + 78", "output": "43 + 78 = 121\nFINAL: 121", "pred": 121, "answer": 121}
+{"id": "validation_0185", "question": "48 - 16", "output": "48 - 16 = 32\nFINAL: 32", "pred": 32, "answer": 32}
+{"id": "validation_0186", "question": "(79 - 42) * 6", "output": "79 - 42 = 37\n37 * 6 = 222\nFINAL: 222", "pred": 222, "answer": 222}
+{"id": "validation_0187", "question": "32 + 7 * 8", "output": "32 + 7 * 8 = 32 + 56 = 88\nFINAL: 88", "pred": 88, "answer": 88}
+{"id": "validation_0188", "question": "78 * 88 - 27", "output": "78 * 88 = 6984\n6984 - 27 = 6957\nFINAL: 6957", "pred": 6957, "answer": 6837}
+{"id": "validation_0189", "question": "76 - 73", "output": "76 - 73 = 3\nFINAL: 3", "pred": 3, "answer": 3}
+{"id": "validation_0190", "question": "17 * 5", "output": "17 * 5 = 85\nFINAL: 85", "pred": 85, "answer": 85}
+{"id": "validation_0191", "question": "56 * 9", "output": "56 * 9 = 504\nFINAL: 504", "pred": 504, "answer": 504}
+{"id": "validation_0192", "question": "10 + 33", "output": "10 + 33 = 43\nFINAL: 43", "pred": 43, "answer": 43}
+{"id": "validation_0193", "question": "(62 - 36) * 2", "output": "62 - 36 = 26\n26 * 2 = 52\nFINAL: 52", "pred": 52, "answer": 52}
+{"id": "validation_0194", "question": "36 + 2 * 8", "output": "36 + 2 * 8 = 36 + 16 = 52\nFINAL: 52", "pred": 52, "answer": 52}
+{"id": "validation_0195", "question": "79 * 97 - 43", "output": "79 * 97 = 7673\n7673 - 43 = 7630\nFINAL: 7630", "pred": 7630, "answer": 7620}
+{"id": "validation_0196", "question": "(86 - 86) * 6", "output": "86 - 86 = 0\n0 * 6 = 0\nFINAL: 0", "pred": 0, "answer": 0}
+{"id": "validation_0197", "question": "31 + 6 * 9", "output": "31 + 6 * 9 = 31 + 54 = 85\nFINAL: 85", "pred": 85, "answer": 85}
+{"id": "validation_0198", "question": "(66 - 30) * 7", "output": "66 - 30 = 36\n36 * 7 = 252\nFINAL: 252", "pred": 252, "answer": 252}
+{"id": "validation_0199", "question": "37 * 3", "output": "37 * 3 = 111\nFINAL: 111", "pred": 111, "answer": 111}
+{"id": "validation_0200", "question": "75 - 67", "output": "75 - 67 = 8\nFINAL: 8", "pred": 8, "answer": 8}
+{"id": "validation_0201", "question": "(51 - 50) * 7", "output": "51 - 50 = 1\n1 * 7 = 7\nFINAL: 7", "pred": 7, "answer": 7}
+{"id": "validation_0202", "question": "14 * 4", "output": "14 * 4 = 56\nFINAL: 56", "pred": 56, "answer": 56}
+{"id": "validation_0203", "question": "79 - 32", "output": "79 - 32 = 47\nFINAL: 47", "pred": 47, "answer": 47}
+{"id": "validation_0204", "question": "(52 - 25) * 7", "output": "52 - 25 = 27\n27 * 7 = 189\nFINAL: 189", "pred": 189, "answer": 189}
+{"id": "validation_0205", "question": "81 * 3", "output": "81 * 3 = 243\nFINAL: 243", "pred": 243, "answer": 243}
+{"id": "validation_0206", "question": "69 - 50", "output": "69 - 50 = 19\nFINAL: 19", "pred": 19, "answer": 19}
+{"id": "validation_0207", "question": "(56 - 26) * 5", "output": "56 - 26 = 30\n30 * 5 = 150\nFINAL: 150", "pred": 150, "answer": 150}
+{"id": "validation_0208", "question": "42 * 66 - 35", "output": "42 * 66 = 2772\n2772 - 35 = 2737\nFINAL: 2737", "pred": 2737, "answer": 2737}
+{"id": "validation_0209", "question": "18 * 25 - 60", "output": "18 * 25 = 450\n450 - 60 = 390\nFINAL: 390", "pred": 390, "answer": 390}
+{"id": "validation_0210", "question": "64 - 44", "output": "64 - 44 = 20\nFINAL: 20", "pred": 20, "answer": 20}
+{"id": "validation_0211", "question": "48 * 64 - 67", "output": "48 * 64 = 3072\n3072 - 67 = 3005\nFINAL: 3005", "pred": 3005, "answer": 3005}
+{"id": "validation_0212", "question": "47 * 70 - 90", "output": "47 * 70 = 3290\n3290 - 90 = 3200\nFINAL: 3200", "pred": 3200, "answer": 3200}
+{"id": "validation_0213", "question": "61 - 31", "output": "61 - 31 = 30\nFINAL: 30", "pred": 30, "answer": 30}
+{"id": "validation_0214", "question": "59 - 54", "output": "59 - 54 = 5\n\nFINAL: 5", "pred": 5, "answer": 5}
+{"id": "validation_0215", "question": "(44 - 17) * 9", "output": "44 - 17 = 27\n27 * 9 = 243\nFINAL: 243", "pred": 243, "answer": 243}
+{"id": "validation_0216", "question": "(38 - 23) * 6", "output": "38 - 23 = 15\n15 * 6 = 90\nFINAL: 90", "pred": 90, "answer": 90}
+{"id": "validation_0217", "question": "(21 - 11) * 5", "output": "21 - 11 = 10\n10 * 5 = 50\nFINAL: 50", "pred": 50, "answer": 50}
+{"id": "validation_0218", "question": "55 + 5 * 6", "output": "55 + 5 * 6 = 55 + 30 = 85\nFINAL: 85", "pred": 85, "answer": 85}
+{"id": "validation_0219", "question": "82 + 4 * 7", "output": "82 + 4 * 7 = 82 + 28 = 110\nFINAL: 110", "pred": 110, "answer": 110}
+{"id": "validation_0220", "question": "29 - 15", "output": "29 - 15 = 14\nFINAL: 14", "pred": 14, "answer": 14}
+{"id": "validation_0221", "question": "28 * 76 - 76", "output": "28 * 76 = 2128\n2128 - 76 = 2052\nFINAL: 2052", "pred": 2052, "answer": 2052}
+{"id": "validation_0222", "question": "21 + 5 * 6", "output": "21 + 5 * 6 = 21 + 30 = 51\nFINAL: 51", "pred": 51, "answer": 51}
+{"id": "validation_0223", "question": "92 - 45", "output": "92 - 45 = 47\nFINAL: 47", "pred": 47, "answer": 47}
+{"id": "validation_0224", "question": "56 + 5 * 9", "output": "56 + 5 * 9 = 56 + 45 = 101\nFINAL: 101", "pred": 101, "answer": 101}
+{"id": "validation_0225", "question": "88 - 85", "output": "88 - 85 = 3", "pred": null, "answer": 3}
+{"id": "validation_0226", "question": "(79 - 39) * 6", "output": "79 - 39 = 40\n40 * 6 = 240\nFINAL: 240", "pred": 240, "answer": 240}
+{"id": "validation_0227", "question": "17 * 74 - 81", "output": "17 * 74 = 1238\n1238 - 81 = 1157\nFINAL: 1157", "pred": 1157, "answer": 1177}
+{"id": "validation_0228", "question": "(53 - 13) * 9", "output": "53 - 13 = 40\n40 * 9 = 360\nFINAL: 360", "pred": 360, "answer": 360}
+{"id": "validation_0229", "question": "96 - 91", "output": "96 - 91 = 5", "pred": null, "answer": 5}
+{"id": "validation_0230", "question": "12 + 58", "output": "12 + 58 = 70\nFINAL: 70", "pred": 70, "answer": 70}
+{"id": "validation_0231", "question": "(84 - 50) * 4", "output": "84 - 50 = 34\n34 * 4 = 136\nFINAL: 136", "pred": 136, "answer": 136}
+{"id": "validation_0232", "question": "14 + 33", "output": "14 + 33 = 47\nFINAL: 47", "pred": 47, "answer": 47}
+{"id": "validation_0233", "question": "(81 - 45) * 9", "output": "81 - 45 = 36\n36 * 9 = 324\nFINAL: 324", "pred": 324, "answer": 324}
+{"id": "validation_0234", "question": "15 * 15 - 63", "output": "15 * 15 = 225\n225 - 63 = 162\nFINAL: 162", "pred": 162, "answer": 162}
+{"id": "validation_0235", "question": "26 * 86 - 69", "output": "26 * 86 = 2336\n2336 - 69 = 2267\nFINAL: 2267", "pred": 2267, "answer": 2167}
+{"id": "validation_0236", "question": "45 - 40", "output": "45 - 40 = 5", "pred": null, "answer": 5}
+{"id": "validation_0237", "question": "15 + 68", "output": "15 + 68 = 83\nFINAL: 83", "pred": 83, "answer": 83}
+{"id": "validation_0238", "question": "29 * 52 - 43", "output": "29 * 52 = 1508\n1508 - 43 = 1465\nFINAL: 1465", "pred": 1465, "answer": 1465}
+{"id": "validation_0239", "question": "26 * 4", "output": "26 * 4 = 104\nFINAL: 104", "pred": 104, "answer": 104}
+{"id": "validation_0240", "question": "27 + 65", "output": "27 + 65 = 92\nFINAL: 92", "pred": 92, "answer": 92}
+{"id": "validation_0241", "question": "(81 - 62) * 2", "output": "81 - 62 = 19\n19 * 2 = 38\nFINAL: 38", "pred": 38, "answer": 38}
+{"id": "validation_0242", "question": "47 * 3", "output": "47 * 3 = 141\nFINAL: 141", "pred": 141, "answer": 141}
+{"id": "validation_0243", "question": "40 + 71", "output": "40 + 71 = 111\nFINAL: 111", "pred": 111, "answer": 111}
+{"id": "validation_0244", "question": "28 * 46 - 56", "output": "28 * 46 = 1288\n1288 - 56 = 1232\nFINAL: 1232", "pred": 1232, "answer": 1232}
+{"id": "validation_0245", "question": "26 + 81", "output": "26 + 81 = 107\nFINAL: 107", "pred": 107, "answer": 107}
+{"id": "validation_0246", "question": "65 - 49", "output": "65 - 49 = 16\nFINAL: 16", "pred": 16, "answer": 16}
+{"id": "validation_0247", "question": "10 * 85 - 92", "output": "10 * 85 = 850\n850 - 92 = 758\nFINAL: 758", "pred": 758, "answer": 758}
+{"id": "validation_0248", "question": "70 * 87 - 34", "output": "70 * 87 = 6090\n6090 - 34 = 6056\nFINAL: 6056", "pred": 6056, "answer": 6056}
+{"id": "validation_0249", "question": "(72 - 41) * 5", "output": "72 - 41 = 31\n31 * 5 = 155\nFINAL: 155", "pred": 155, "answer": 155}
+{"id": "validation_0250", "question": "28 - 16", "output": "28 - 16 = 12\nFINAL: 12", "pred": 12, "answer": 12}
+{"id": "validation_0251", "question": "60 - 40", "output": "60 - 40 = 20\nFINAL: 20", "pred": 20, "answer": 20}
+{"id": "validation_0252", "question": "90 - 80", "output": "90 - 80 = 10\nFINAL: 10", "pred": 10, "answer": 10}
+{"id": "validation_0253", "question": "32 + 4 * 7", "output": "32 + 4 * 7 = 32 + 28 = 60\nFINAL: 60", "pred": 60, "answer": 60}
+{"id": "validation_0254", "question": "24 - 17", "output": "24 - 17 = 7", "pred": null, "answer": 7}
+{"id": "validation_0255", "question": "17 - 10", "output": "17 - 10 = 7", "pred": null, "answer": 7}
+{"id": "validation_0256", "question": "36 * 8", "output": "36 * 8 = 288\nFINAL: 288", "pred": 288, "answer": 288}
+{"id": "validation_0257", "question": "29 + 49", "output": "29 + 49 = 78\nFINAL: 78", "pred": 78, "answer": 78}
+{"id": "validation_0258", "question": "49 + 96", "output": "49 + 96 = 145\nFINAL: 145", "pred": 145, "answer": 145}
+{"id": "validation_0259", "question": "(73 - 30) * 7", "output": "73 - 30 = 43\n43 * 7 = 301\nFINAL: 301", "pred": 301, "answer": 301}
+{"id": "validation_0260", "question": "56 * 6", "output": "FINAL: 336", "pred": 336, "answer": 336}
+{"id": "validation_0261", "question": "35 + 4 * 9", "output": "35 + 4 * 9 = 35 + 36 = 71\nFINAL: 71", "pred": 71, "answer": 71}
+{"id": "validation_0262", "question": "37 - 29", "output": "37 - 29 = 8", "pred": null, "answer": 8}
+{"id": "validation_0263", "question": "40 * 93 - 15", "output": "40 * 93 = 3720\n3720 - 15 = 3705\nFINAL: 3705", "pred": 3705, "answer": 3705}
+{"id": "validation_0264", "question": "83 + 3 * 9", "output": "83 + 3 * 9 = 83 + 27 = 110\nFINAL: 110", "pred": 110, "answer": 110}
+{"id": "validation_0265", "question": "(41 - 19) * 5", "output": "41 - 19 = 22\n22 * 5 = 110\nFINAL: 110", "pred": 110, "answer": 110}
+{"id": "validation_0266", "question": "27 * 7", "output": "27 * 7 = 189\nFINAL: 189", "pred": 189, "answer": 189}
+{"id": "validation_0267", "question": "84 - 61", "output": "84 - 61 = 23\nFINAL: 23", "pred": 23, "answer": 23}
+{"id": "validation_0268", "question": "27 * 71 - 58", "output": "27 * 71 = 2707\n2707 - 58 = 2649\nFINAL: 2649", "pred": 2649, "answer": 1859}
+{"id": "validation_0269", "question": "(68 - 15) * 5", "output": "68 - 15 = 53\n53 * 5 = 265\nFINAL: 265", "pred": 265, "answer": 265}
+{"id": "validation_0270", "question": "29 + 56", "output": "29 + 56 = 85\nFINAL: 85", "pred": 85, "answer": 85}
+{"id": "validation_0271", "question": "31 + 86", "output": "31 + 86 = 117\nFINAL: 117", "pred": 117, "answer": 117}
+{"id": "validation_0272", "question": "(66 - 26) * 8", "output": "66 - 26 = 40\n40 * 8 = 320\nFINAL: 320", "pred": 320, "answer": 320}
+{"id": "validation_0273", "question": "25 + 3 * 4", "output": "25 + 3 * 4 = 25 + 12 = 37\nFINAL: 37", "pred": 37, "answer": 37}
+{"id": "validation_0274", "question": "11 + 88", "output": "11 + 88 = 99\nFINAL: 99", "pred": 99, "answer": 99}
+{"id": "validation_0275", "question": "53 + 3 * 4", "output": "53 + 3 * 4 = 53 + 12 = 65\nFINAL: 65", "pred": 65, "answer": 65}
+{"id": "validation_0276", "question": "10 * 4", "output": "10 * 4 = 40", "pred": null, "answer": 40}
+{"id": "validation_0277", "question": "(67 - 57) * 8", "output": "67 - 57 = 10\n10 * 8 = 80\nFINAL: 80", "pred": 80, "answer": 80}
+{"id": "validation_0278", "question": "61 + 3 * 4", "output": "61 + 3 * 4 = 61 + 12 = 73\nFINAL: 73", "pred": 73, "answer": 73}
+{"id": "validation_0279", "question": "59 * 72 - 55", "output": "59 * 72 = 59 * 100 - 59 * 5\n59 * 100 = 5900\n59 * 5 = 295\n5900 - 295 = 5605\nFINAL: 5605", "pred": 5605, "answer": 4193}
+{"id": "validation_0280", "question": "57 + 3 * 3", "output": "57 + 3 * 3 = 57 + 9 = 66\nFINAL: 66", "pred": 66, "answer": 66}
+{"id": "validation_0281", "question": "44 - 31", "output": "44 - 31 = 13\nFINAL: 13", "pred": 13, "answer": 13}
+{"id": "validation_0282", "question": "90 - 19", "output": "90 - 19 = 71\nFINAL: 71", "pred": 71, "answer": 71}
+{"id": "validation_0283", "question": "52 + 86", "output": "52 + 86 = 138\nFINAL: 138", "pred": 138, "answer": 138}
+{"id": "validation_0284", "question": "44 + 3 * 8", "output": "44 + 3 * 8 = 44 + 24 = 68\nFINAL: 68", "pred": 68, "answer": 68}
+{"id": "validation_0285", "question": "21 + 93", "output": "21 + 93 = 114\nFINAL: 114", "pred": 114, "answer": 114}
+{"id": "validation_0286", "question": "65 * 85 - 10", "output": "65 * 85 = 5525\n5525 - 10 = 5515\nFINAL: 5515", "pred": 5515, "answer": 5515}
+{"id": "validation_0287", "question": "42 * 4", "output": "42 * 4 = 168\nFINAL: 168", "pred": 168, "answer": 168}
+{"id": "validation_0288", "question": "83 * 2", "output": "83 * 2 = 166\nFINAL: 166", "pred": 166, "answer": 166}
+{"id": "validation_0289", "question": "16 * 6", "output": "16 * 6 = 96\nFINAL: 96", "pred": 96, "answer": 96}
+{"id": "validation_0290", "question": "87 + 4 * 5", "output": "87 + 4 * 5 = 87 + 20 = 107\nFINAL: 107", "pred": 107, "answer": 107}
+{"id": "validation_0291", "question": "36 * 4", "output": "36 * 4 = 144\nFINAL: 144", "pred": 144, "answer": 144}
+{"id": "validation_0292", "question": "73 - 61", "output": "73 - 61 = 12\nFINAL: 12", "pred": 12, "answer": 12}
+{"id": "validation_0293", "question": "53 * 2", "output": "53 * 2 = 106\nFINAL: 106", "pred": 106, "answer": 106}
+{"id": "validation_0294", "question": "11 + 35", "output": "11 + 35 = 46\nFINAL: 46", "pred": 46, "answer": 46}
+{"id": "validation_0295", "question": "94 * 2", "output": "94 * 2 = 188\nFINAL: 188", "pred": 188, "answer": 188}
+{"id": "validation_0296", "question": "58 - 13", "output": "58 - 13 = 45\nFINAL: 45", "pred": 45, "answer": 45}
+{"id": "validation_0297", "question": "83 - 65", "output": "83 - 65 = 18\nFINAL: 18", "pred": 18, "answer": 18}
+{"id": "validation_0298", "question": "72 * 6", "output": "72 * 6 = 432\nFINAL: 432", "pred": 432, "answer": 432}
+{"id": "validation_0299", "question": "69 + 75", "output": "FINAL: 69 + 75 = 144", "pred": 69, "answer": 144}
