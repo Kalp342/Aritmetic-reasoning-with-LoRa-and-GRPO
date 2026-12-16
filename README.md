@@ -1,13 +1,10 @@
 # Arithmetic reasoning with LoRA and GRPO: Kalp Patel's V6
 
 NYU Tandon Deep Learning, Fall 2026, Project 2 (Team RK: Kalp Patel and Rishi Ajith).
-This repository contains **Kalp Patel's work only**: the code, checkpoint, logs and outputs behind the selected Kaggle entry `submission_v6.csv`. Rishi Ajith's selected V5 entry is documented separately in his own repository.
 
 | Selected entry | Trainable params | Validation | Kaggle public | Kaggle private |
 |---|---|---|---|---|
 | Kalp Patel, V6 (`submission_v6.csv`) | 955,392 | **298/300 (99.33%)**: easy 100, medium 100, hard 98 | 0.98333 | **0.99523** |
-
-The team (with Rishi's V5 as the second selected entry) finished 25th on the public and 22nd on the private leaderboard.
 
 ![GRPO training reward and validation accuracy](figures/v6-training.png)
 
@@ -94,7 +91,3 @@ The Kaggle CSVs are not redistributed (see `data/README.md`).
 - Training used only the training questions and labels. The SFT targets are the model's own samples, filtered by the labels. Validation was used only to select the SFT epoch and the GRPO checkpoint, and test was never used for training or selection.
 - Inference uses one greedy completion, at most 128 new tokens, a fixed prompt and a fixed parser. There is no calculator, retrieval, other model, reranking or ensembling.
 - The fixed prompt contains one hand-written demonstration trace based on a handout example. We have asked course staff to confirm that prompt demonstrations of this kind are acceptable.
-
-## Acknowledgements
-Code was written with the help of a coding LLM (Anthropic Claude), cited as the course rules require.
-References: Shao et al., *DeepSeekMath* (GRPO), 2024. Hu et al., *LoRA*, 2021. Zelikman et al., *STaR*, 2022. Qwen Team, *Qwen2.5 Technical Report*, 2024. Hugging Face Transformers and PEFT.
