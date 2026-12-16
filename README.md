@@ -2,7 +2,7 @@
 
 NYU Tandon Deep Learning, Fall 2026, Project 2 (Team RK: Kalp Patel and Rishi Ajith).
 
-This repository holds both of Team RK's selected Kaggle entries: **Kalp Patel's V6** (`submission_v6.csv`, documented below) and **Rishi Ajith's V5** (`submission_v5.csv`, with `final_adapter_v5` and `predict_v5.py`), which Rishi adds to this repository. The "earlier V5" mentioned in Kalp's sections below is a different, unselected experiment of Kalp's.
+This repository holds both of Team RK's selected Kaggle entries: **Kalp Patel's V6** (`submission_v6.csv`, documented below) and **[Rishi Ajith's V5](README_v5.md)** (`submission_v5.csv`, with `final_adapter_v5` and `predict_v5.py`). The "earlier V5" mentioned in Kalp's sections below is a different, unselected experiment of Kalp's.
 
 | Selected entry | Trainable params | Validation | Kaggle public | Kaggle private |
 |---|---|---|---|---|
@@ -93,3 +93,11 @@ The Kaggle CSVs are not redistributed (see `data/README.md`).
 - Training used only the training questions and labels. The SFT targets are the model's own samples, filtered by the labels. Validation was used only to select the SFT epoch and the GRPO checkpoint, and test was never used for training or selection.
 - Inference uses one greedy completion, at most 128 new tokens, a fixed prompt and a fixed parser. There is no calculator, retrieval, other model, reranking or ensembling.
 - The fixed prompt contains one hand-written demonstration trace based on a handout example. We have asked course staff to confirm that prompt demonstrations of this kind are acceptable.
+
+## Rishi Ajith's selected V5
+
+V5 scored **299/300 (99.67%)** on official validation, with 100 easy, 100 medium, and 99 hard answers correct. It scored **0.99444 public** and **0.98571 private** on Kaggle. The adapter contains **946,176 trainable parameters**.
+
+- [V5 setup, training commands, seeds, and replay check](README_v5.md)
+- [Inference script](predict_v5.py) · [Selected adapter](final_adapter_v5/) · [Selected CSV](submission_v5.csv)
+- [Validation and parameter verification](verify_v5.py) · [Run evidence](results/v5/) · [Reward curve](figures/v5-training.pdf)
