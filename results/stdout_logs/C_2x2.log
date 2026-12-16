@@ -1,0 +1,50 @@
+nohup: ignoring input
+trainable params: 955392
+training questions after filter: 300
+step 0 val: {'overall': 0.9933333333333333, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.98, 'medium': 1.0}
+{"step": 5, "reward": 1.162500023841858, "acc": 0.859375, "len": 64.171875, "frac_active": 1.0, "kl": 0.12742141183054823, "min": 0.947971773147583}
+{"step": 10, "reward": 0.968828022480011, "acc": 0.6875, "len": 67.109375, "frac_active": 1.0, "kl": 0.12210677949596756, "min": 1.5997096618016562}
+{"step": 15, "reward": 1.1050000190734863, "acc": 0.8203125, "len": 66.5546875, "frac_active": 1.0, "kl": 0.21657672165173125, "min": 2.241369438171387}
+step 15 val: {'overall': 0.9866666666666667, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.96, 'medium': 1.0}
+  new best 0.9866666666666667
+{"step": 20, "reward": 1.2156249284744263, "acc": 0.921875, "len": 65.46875, "frac_active": 1.0, "kl": 0.21102111607007593, "min": 3.187679350376129}
+{"step": 25, "reward": 1.143593668937683, "acc": 0.8515625, "len": 69.421875, "frac_active": 1.0, "kl": 0.11904466170972729, "min": 3.88091428677241}
+<string>:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?
+{"step": 30, "reward": 1.186953067779541, "acc": 0.8984375, "len": 60.59375, "frac_active": 1.0, "kl": 0.14511880928735993, "min": 4.532622838020325}
+step 30 val: {'overall': 0.9866666666666667, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.96, 'medium': 1.0}
+{"step": 35, "reward": 1.1579687595367432, "acc": 0.8671875, "len": 64.25, "frac_active": 1.0, "kl": 0.1585407985323598, "min": 5.448077130317688}
+{"step": 40, "reward": 1.1379687786102295, "acc": 0.84375, "len": 72.9375, "frac_active": 1.0, "kl": 0.1268620781134415, "min": 6.109550829728445}
+{"step": 45, "reward": 1.1232812404632568, "acc": 0.84375, "len": 65.953125, "frac_active": 0.9921875, "kl": 0.1697803120986809, "min": 6.75623023112615}
+step 45 val: {'overall': 0.99, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.97, 'medium': 1.0}
+  new best 0.99
+{"step": 50, "reward": 1.208437442779541, "acc": 0.9140625, "len": 69.859375, "frac_active": 1.0, "kl": 0.22945221892621154, "min": 7.682026195526123}
+{"step": 55, "reward": 0.9786718487739563, "acc": 0.7109375, "len": 57.21875, "frac_active": 1.0, "kl": 0.20055754779792756, "min": 8.360640410582224}
+{"step": 60, "reward": 1.1082030534744263, "acc": 0.8203125, "len": 66.4375, "frac_active": 1.0, "kl": 0.14551732681432314, "min": 9.021829024950664}
+step 60 val: {'overall': 0.9866666666666667, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.96, 'medium': 1.0}
+{"step": 65, "reward": 1.1457812786102295, "acc": 0.859375, "len": 67.2421875, "frac_active": 1.0, "kl": 0.37329203057291893, "min": 9.933525427182515}
+{"step": 70, "reward": 1.099218726158142, "acc": 0.8125, "len": 63.2109375, "frac_active": 1.0, "kl": 0.15577964018926738, "min": 10.651714913050334}
+{"step": 75, "reward": 1.1028125286102295, "acc": 0.8046875, "len": 67.21875, "frac_active": 1.0, "kl": 0.1680077038937422, "min": 11.324997584025065}
+step 75 val: {'overall': 0.99, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.97, 'medium': 1.0}
+{"step": 80, "reward": 1.1531248092651367, "acc": 0.8671875, "len": 67.6171875, "frac_active": 1.0, "kl": 0.22578549374052034, "min": 12.25618680715561}
+{"step": 85, "reward": 1.1781249046325684, "acc": 0.890625, "len": 61.890625, "frac_active": 1.0, "kl": 0.10650471574397619, "min": 12.901470788319905}
+{"step": 90, "reward": 1.1736717224121094, "acc": 0.8828125, "len": 61.5859375, "frac_active": 1.0, "kl": 0.16205422811424702, "min": 13.517455577850342}
+step 90 val: {'overall': 0.9866666666666667, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.96, 'medium': 1.0}
+{"step": 95, "reward": 1.1566405296325684, "acc": 0.8671875, "len": 70.8203125, "frac_active": 1.0, "kl": 0.13698592777746657, "min": 14.377293372154236}
+{"step": 100, "reward": 1.2301898002624512, "acc": 0.9296875, "len": 69.9921875, "frac_active": 1.0, "kl": 0.25594128092320745, "min": 15.026321895917256}
+{"step": 105, "reward": 1.2175780534744263, "acc": 0.921875, "len": 61.8515625, "frac_active": 1.0, "kl": 0.11540685453483579, "min": 15.649401998519897}
+step 105 val: {'overall': 0.9866666666666667, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.96, 'medium': 1.0}
+{"step": 110, "reward": 1.1582030057907104, "acc": 0.8671875, "len": 60.71875, "frac_active": 1.0, "kl": 0.130002019826248, "min": 16.526675327618918}
+{"step": 115, "reward": 1.049531102180481, "acc": 0.7578125, "len": 67.5390625, "frac_active": 1.0, "kl": 0.14637305820657037, "min": 17.155740229288735}
+<string>:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?
+<string>:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?
+{"step": 120, "reward": 1.176283359527588, "acc": 0.8828125, "len": 66.40625, "frac_active": 1.0, "kl": 1.7673139926686006, "min": 17.79168127377828}
+step 120 val: {'overall': 0.99, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.97, 'medium': 1.0}
+{"step": 125, "reward": 1.2377344369888306, "acc": 0.9375, "len": 67.1015625, "frac_active": 1.0, "kl": 0.14963348087546627, "min": 18.664528012275696}
+{"step": 130, "reward": 1.20437490940094, "acc": 0.90625, "len": 56.3984375, "frac_active": 1.0, "kl": 0.12269585838375997, "min": 19.295341138044993}
+<string>:1: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?
+{"step": 135, "reward": 0.9619531631469727, "acc": 0.671875, "len": 66.375, "frac_active": 1.0, "kl": 0.20896277140313846, "min": 19.887330941359203}
+step 135 val: {'overall': 0.99, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.97, 'medium': 1.0}
+{"step": 140, "reward": 1.0674219131469727, "acc": 0.78125, "len": 66.8203125, "frac_active": 1.0, "kl": 0.24918656364234862, "min": 20.753751043478648}
+{"step": 145, "reward": 1.2057812213897705, "acc": 0.9140625, "len": 59.046875, "frac_active": 1.0, "kl": 0.10813008026018064, "min": 21.40904087225596}
+step 148 val: {'overall': 0.99, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.97, 'medium': 1.0}
+done. best val 0.99 minutes 22.011571923891704

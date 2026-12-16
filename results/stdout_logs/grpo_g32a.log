@@ -1,0 +1,13 @@
+nohup: ignoring input
+trainable params: 955392
+training questions after filter: 300
+step 0 val: {'overall': 0.9933333333333333, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.98, 'medium': 1.0}
+{"step": 5, "reward": 0.9367187023162842, "acc": 0.9296875, "len": 66.9921875, "frac_active": 0.75, "kl": 0.16747620495156723, "min": 0.9311951716740926}
+{"step": 10, "reward": 0.8171875476837158, "acc": 0.796875, "len": 71.1796875, "frac_active": 1.0, "kl": 0.19551730624355818, "min": 1.622377586364746}
+{"step": 15, "reward": 0.8437500596046448, "acc": 0.828125, "len": 65.8515625, "frac_active": 1.0, "kl": 0.13280837506724077, "min": 2.3276612917582193}
+step 15 val: {'overall': 0.99, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.97, 'medium': 1.0}
+  new best 0.99
+{"step": 20, "reward": 0.5757812261581421, "acc": 0.53125, "len": 64.1640625, "frac_active": 0.75, "kl": 0.1429937441647898, "min": 3.302954884370168}
+{"step": 25, "reward": 0.80859375, "acc": 0.7890625, "len": 64.7734375, "frac_active": 1.0, "kl": 0.15277823900345394, "min": 4.030189450581869}
+{"step": 30, "reward": 0.765625, "acc": 0.7421875, "len": 63.0078125, "frac_active": 1.0, "kl": 0.1417938324655721, "min": 4.717642446358998}
+step 30 val: {'overall': 0.9866666666666667, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.96, 'medium': 1.0}

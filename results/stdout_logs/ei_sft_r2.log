@@ -1,0 +1,31 @@
+trainable params: 955392
+rejection sampling: 1705/1800 questions solved, 3967 examples, 0.0 min
+ep 0 step 20/496 loss 0.0956
+ep 0 step 40/496 loss 0.1349
+ep 0 step 60/496 loss 0.0774
+ep 0 step 80/496 loss 0.1224
+ep 0 step 100/496 loss 0.1908
+ep 0 step 120/496 loss 0.1270
+ep 0 step 140/496 loss 0.1075
+ep 0 step 160/496 loss 0.2647
+ep 0 step 180/496 loss 0.1031
+ep 0 step 200/496 loss 0.0834
+ep 0 step 220/496 loss 0.0654
+ep 0 step 240/496 loss 0.0921
+epoch 0 val: {'overall': 0.9366666666666666, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.83, 'medium': 0.98}
+  saved best 0.9366666666666666
+ep 1 step 260/496 loss 0.1193
+ep 1 step 280/496 loss 0.1105
+ep 1 step 300/496 loss 0.1242
+ep 1 step 320/496 loss 0.2428
+ep 1 step 340/496 loss 0.0970
+ep 1 step 360/496 loss 0.0859
+ep 1 step 380/496 loss 0.1499
+ep 1 step 400/496 loss 0.1168
+ep 1 step 420/496 loss 0.1298
+ep 1 step 440/496 loss 0.2462
+ep 1 step 460/496 loss 0.0845
+ep 1 step 480/496 loss 0.0903
+epoch 1 val: {'overall': 0.95, 'format_rate': 0.9966666666666667, 'easy': 1.0, 'hard': 0.85, 'medium': 1.0}
+  saved best 0.95
+saved runs/ei_r2 minutes 2.383152635892232

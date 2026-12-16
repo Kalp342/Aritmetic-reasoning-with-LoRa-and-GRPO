@@ -1,0 +1,4 @@
+300 questions x 64: correct 0.609, split 0.790, split&correct 0.494, split-acc 0.626, questions with a kept trace 296, kept 5083, 5.8 min
+33 * 50 - 83 | BEGIN Problem: ; (33 * 50) - 83 ; = 1650 - 83 ; = 1567 ; FINAL: 1567
+33 * 50 - 83 | Final answer is: ;  ; 33 * 50 = 1650   ; 1650 - 83 = 1567   ; FINAL: 1567
+33 * 50 - 83 | BEGIN Problem: ;  ; (33 * 50) - 83  ;  ; = 1650 - 83  ;  ; = 1567  ; FINAL: 1567

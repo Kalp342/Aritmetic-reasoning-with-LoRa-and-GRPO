@@ -1,0 +1,13 @@
+trainable params: 955392
+rejection sampling: 1706/1800 questions solved, 2790 examples, 0.0 min
+ep 0 step 20/175 loss 0.0974
+ep 0 step 40/175 loss 0.0898
+ep 0 step 60/175 loss 0.4294
+ep 0 step 80/175 loss 0.1335
+ep 0 step 100/175 loss 0.0399
+ep 0 step 120/175 loss 0.1410
+ep 0 step 140/175 loss 0.2023
+ep 0 step 160/175 loss 0.0850
+epoch 0 val: {'overall': 0.9866666666666667, 'format_rate': 1.0, 'easy': 1.0, 'hard': 0.96, 'medium': 1.0}
+  saved best 0.9866666666666667
+saved runs/ei_r2b minutes 0.9320426225662232
