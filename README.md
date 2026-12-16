@@ -2,6 +2,8 @@
 
 NYU Tandon Deep Learning, Fall 2026, Project 2 (Team RK: Kalp Patel and Rishi Ajith).
 
+This repository holds both of Team RK's selected Kaggle entries: **Kalp Patel's V6** (`submission_v6.csv`, documented below) and **Rishi Ajith's V5** (`submission_v5.csv`, with `final_adapter_v5` and `predict_v5.py`), which Rishi adds to this repository. The "earlier V5" mentioned in Kalp's sections below is a different, unselected experiment of Kalp's.
+
 | Selected entry | Trainable params | Validation | Kaggle public | Kaggle private |
 |---|---|---|---|---|
 | Kalp Patel, V6 (`submission_v6.csv`) | 955,392 | **298/300 (99.33%)**: easy 100, medium 100, hard 98 | 0.98333 | **0.99523** |
